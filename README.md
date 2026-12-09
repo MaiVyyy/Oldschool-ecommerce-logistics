@@ -284,10 +284,6 @@ The process included:
 6. Track the shipment on the GHN system.
 7. Record the delivery result.
 
-![GHN shipment management](docs/images/06-ghn-shipment-tracking.png)
-
-*Figure 7. Shipment creation and delivery tracking through GHN.*
-
 > The project demonstrates the configured delivery workflow and practical shipment operations. It does not claim a fully automated, production-grade API integration between Haravan and GHN.
 
 ### 8.2. Exception Handling
@@ -301,10 +297,6 @@ The project also practiced common post-order scenarios:
 | Product return | Record the return, inspect the item, and update inventory |
 | Product exchange | Process the replacement order and update stock |
 | Refund | Record the applicable return and refund transaction |
-
-![Return and exchange operations](docs/images/07-return-exchange.png)
-
-*Figure 8. Return and exchange operations practiced in Haravan.*
 
 ---
 
@@ -326,7 +318,7 @@ The recorded reporting period was **November 7–13, 2026**.
 
 ![Haravan operational dashboard](docs/images/08-haravan-dashboard.png)
 
-*Figure 9. Haravan dashboard showing order volume, net sales, and return value.*
+*Figure 7. Haravan dashboard showing order volume, net sales, and return value.*
 
 ### 9.2. Interpretation
 
@@ -392,7 +384,7 @@ The SARIMA model was compared against a Seasonal Naive benchmark.
 
 ![SKU demand forecast](docs/images/09-sarima-demand-forecast.png)
 
-*Figure 10. Monthly demand forecasts for four illustrative SKUs.*
+*Figure 8. Monthly demand forecasts for four illustrative SKUs.*
 
 **Key finding:** Seasonal Naive outperformed SARIMA across all three evaluation metrics in this experiment. This indicates that the more complex SARIMA configurations did not provide better forecasting accuracy for the tested dataset.
 
@@ -434,7 +426,7 @@ ABC-XYZ analysis was applied to classify SKUs based on two dimensions:
 
 ![ABC XYZ classification](docs/images/10-abc-xyz-matrix.png)
 
-*Figure 11. SKU distribution across the ABC-XYZ classification matrix.*
+*Figure 9. SKU distribution across the ABC-XYZ classification matrix.*
 
 The classification helps distinguish high-revenue products from lower-contribution products and identify SKUs with different levels of demand variability.
 
@@ -473,7 +465,7 @@ On-hand Inventory
 
 ![Safety stock and reorder point](docs/images/11-safety-stock-rop.png)
 
-*Figure 12. Relationship between Safety Stock and Reorder Point across ABC-XYZ groups.*
+*Figure 10. Relationship between Safety Stock and Reorder Point across ABC-XYZ groups.*
 
 These parameters provide a decision-support basis for determining when inventory replenishment should be considered.
 
